@@ -13,6 +13,7 @@ import tempfile
 
 MODULE_PATHS = (
     "references/texto.md",
+    "references/storytelling.md",
     "references/visual.md",
     "references/apresentacoes.md",
     "references/interfaces.md",

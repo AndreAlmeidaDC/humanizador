@@ -1,5 +1,11 @@
 # Changelog
 
+## 4.1.0 | 2026-12-01 | pacote 2026.12.01
+
+- Incluídos 22 princípios de storytelling de uso opcional na skill e no prompt portátil.
+- Acrescentadas orientações para manter a voz de cada pessoa, adaptar o uso ao canal e preservar a fidelidade de relatos reais.
+- README atualizado com exemplo de uso e diferenças em relação à 4.0.
+
 ## 4.0.0 | 2026-11-12 | pacote 2026.11.12
 
 ### Ampliação de escopo

@@ -3,7 +3,7 @@ name: humanizador
 description: "Revisar e criar comunicação em português brasileiro com clareza, naturalidade e identidade, preservando fatos e intenção. Usar em textos, respostas a pessoas, posts, peças visuais, imagens com texto, carrosséis, apresentações, landing pages, interfaces, conversas de atendimento, gráficos, dashboards, roteiros, áudio, vídeo, legendas e transcrições. Identificar problemas observáveis de linguagem, hierarquia, repetição, legibilidade e coerência; corrigir quando houver material e ferramentas, ou entregar direção de edição. Não detectar autoria por IA nem prometer indetectabilidade."
 ---
 
-# Humanizador Universal 4.0.0
+# Humanizador Universal 4.1.0
 
 ## Origin version check
 
@@ -88,6 +88,7 @@ com certificação. Inferir parâmetros ausentes sem exigir formulário.
 Ler somente as referências necessárias. Em uma tarefa mista, combinar módulos sem
 repetir o mesmo diagnóstico. Manter o núcleo como regra comum.
 
+- Storytelling: consulte references/storytelling.md para criar ou revisar narrativas quando o pedido ou a história justificar. Preserve a voz de quem escreve e a distinção entre ficção e relato factual.
 - Texto e voz autoral: references/texto.md.
 - Peça visual, imagem com texto ou direção de arte: references/visual.md.
 - Apresentação, deck ou carrossel: references/apresentacoes.md e visual quando necessário.

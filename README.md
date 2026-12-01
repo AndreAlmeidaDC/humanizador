@@ -1,4 +1,4 @@
-# Humanizador Universal 4.0.0
+# Humanizador Universal 4.1.0
 
 Autor: André Almeida. Licença: MIT.
 
@@ -11,7 +11,15 @@ inventar fatos ou substituir a identidade do autor.
 coerente com sua intenção. A skill não identifica autoria por IA, não certifica
 acessibilidade e não promete passar por detectores.
 
-## O que muda na 4.0
+## O que mudou na 4.1
+
+O novo [módulo de storytelling](references/storytelling.md) reúne 22 princípios para criar e revisar histórias. Quem usa a skill pode partir de um rascunho, fornecer exemplos da própria escrita ou começar só com público, canal e intenção. A skill escolhe os recursos que ajudam naquele texto. Um aviso simples continua direto.
+
+Num relato profissional, por exemplo, ela pode abrir pela decisão que mudou o rumo do trabalho e recuperar o contexto depois. Falas, motivos, relações de causa e resultados precisam de apoio no material. Em ficção, os mesmos princípios ajudam a imaginar obstáculos, testar finais e dar escolhas aos personagens.
+
+Para experimentar, peça: “Transforme estas notas num relato para a equipe. Preserve meu jeito de escrever e deixe claro o que ainda está em aberto.” O módulo também está incluído em **HUMANIZADOR.md**, a versão portátil.
+
+## O que mudou na 4.0
 
 - Núcleo comum com módulos selecionados pelo material recebido.
 - Revisão de hierarquia, densidade, legibilidade, redundância e identidade visual.
