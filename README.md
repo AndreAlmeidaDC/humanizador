@@ -1,4 +1,4 @@
-# Humanizador Universal 4.1.0
+# Humanizador Universal 4.2.0
 
 Autor: André Almeida. Licença: MIT.
 
@@ -10,6 +10,33 @@ inventar fatos ou substituir a identidade do autor.
 "Humanizar" significa tornar a comunicação compreensível, adequada ao contexto e
 coerente com sua intenção. A skill não identifica autoria por IA, não certifica
 acessibilidade e não promete passar por detectores.
+
+## O que mudou na 4.2
+
+A revisão passa a tratar explicitamente três problemas que uma melhora de estilo
+pode deixar intactos:
+
+- Referências que existem, mas não sustentam a afirmação, o número ou a conclusão.
+- Campos por preencher, notas ao editor e marcações internas copiadas para a peça final.
+- Ausência de informação apresentada como prova de inexistência ou preenchida com
+  uma explicação inventada.
+
+A conferência de evidências acompanha o pedido e os meios disponíveis. Se a tarefa
+é só editar a redação, a skill preserva o conteúdo e aponta uma inconsistência
+relevante sem alegar que pesquisou. Quando há checagem factual, examina a relação
+entre fonte e afirmação e registra o que ficou sem verificar. Uma falha de acesso
+não torna a referência falsa.
+
+Na preparação para publicação, a skill trata resíduos de edição sem apagar créditos
+ou referências. Templates solicitados e exemplos de código conservam seus campos.
+Verbos diretos, termos técnicos, regionalismos e opiniões são avaliados pelo gênero
+e pelo sentido, sem uma lista universal de palavras proibidas.
+
+Exemplo: "Revise este relatório e confira se as referências sustentam as conclusões.
+Separe o que foi verificado do que depende de uma fonte que não está disponível."
+
+Os módulos anteriores, incluindo storytelling, permanecem disponíveis. A 4.2 não
+acrescenta dependências obrigatórias nem transforma a skill em detector de autoria.
 
 ## O que mudou na 4.1
 
@@ -97,6 +124,7 @@ estava na entrada.
 - SKILL.md: instruções centrais e roteamento.
 - HUMANIZADOR.md: versão portátil gerada, com os módulos incorporados.
 - references/texto.md: perfis, voz, padrões e exemplos com preservação factual.
+- references/storytelling.md: princípios opcionais de criação e revisão de narrativas.
 - references/visual.md: peças visuais e direção de arte.
 - references/apresentacoes.md: slides, decks e carrosséis.
 - references/interfaces.md: interfaces, microcopy e conversas.

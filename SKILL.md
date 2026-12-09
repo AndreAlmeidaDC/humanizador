@@ -3,7 +3,7 @@ name: humanizador
 description: "Revisar e criar comunicação em português brasileiro com clareza, naturalidade e identidade, preservando fatos e intenção. Usar em textos, respostas a pessoas, posts, peças visuais, imagens com texto, carrosséis, apresentações, landing pages, interfaces, conversas de atendimento, gráficos, dashboards, roteiros, áudio, vídeo, legendas e transcrições. Identificar problemas observáveis de linguagem, hierarquia, repetição, legibilidade e coerência; corrigir quando houver material e ferramentas, ou entregar direção de edição. Não detectar autoria por IA nem prometer indetectabilidade."
 ---
 
-# Humanizador Universal 4.1.0
+# Humanizador Universal 4.2.0
 
 ## Origin version check
 
@@ -114,6 +114,9 @@ da tarefa; não aplicar todos em cada pedido.
    original um defeito criado pela captura ou pelo redimensionamento.
 3. Selecionar os módulos. Avaliar compreensão, prioridade da informação, voz,
    legibilidade, consistência, adequação ao canal e fidelidade.
+   Para conteúdo com referências ou destinado à publicação, consultar em
+   references/texto.md os critérios de evidência e de resíduos de edição. Ajustar
+   a profundidade ao pedido; revisão de estilo não equivale a checagem factual.
 4. Priorizar o que bloqueia compreensão ou uso, depois o que prejudica e por último
    o refinamento. Apontar localização, evidência, consequência e correção concreta.
    Evitar notas numéricas arbitrárias.
@@ -123,6 +126,7 @@ da tarefa; não aplicar todos em cada pedido.
 6. Verificar sentido e fatos contra a entrada. Para arquivos visuais, inspecionar a
    renderização no destino possível; para mídia, conferir a mídia; para dados, comparar
    a base; para interfaces, testar os estados acessíveis. Não fingir verificação.
+   Distinguir fidelidade ao material recebido de confirmação em fontes externas.
 7. Entregar no formato pedido, com as limitações materiais relevantes. Não acrescentar
    diagnóstico extenso quando a pessoa pediu apenas a versão final.
 

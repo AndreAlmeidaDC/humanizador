@@ -1,5 +1,22 @@
 # Changelog
 
+## 4.2.0 | 2026-12-08 | pacote 2026.12.08
+
+- Detalhada a conferência entre afirmação e fonte: existência, identificação,
+  trecho pertinente, escopo, atribuição e limites do que foi efetivamente verificado.
+- Diferenciadas revisão de estilo, fidelidade à entrada e checagem factual; pesquisa
+  externa acompanha a tarefa e não se torna obrigatória em toda revisão.
+- Acrescentada revisão de resíduos de edição, com preservação de referências,
+  créditos, templates solicitados, código e citações literais.
+- Explicitado que uma consulta sem resultado ou uma fonte inacessível não permitem
+  inventar fatos, motivos de ausência nem concluir que uma referência é falsa.
+- Refinados os critérios de verbos diretos e adequação ao gênero, preservando
+  regionalismos, linguagem técnica, voz e opinião autoral.
+- Incluídos cenários de aceitação e referências editoriais da Wikipédia e do GOV.UK,
+  com seus limites de aplicação. O ensaio não é tratado como detector de autoria.
+- Regenerado o prompt portátil com os critérios novos; mantidos os módulos da 4.1,
+  os gatilhos, as ferramentas opcionais e a política de atualização com consentimento.
+
 ## 4.1.0 | 2026-12-01 | pacote 2026.12.01
 
 - Incluídos 22 princípios de storytelling de uso opcional na skill e no prompt portátil.

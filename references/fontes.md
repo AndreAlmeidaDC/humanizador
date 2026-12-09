@@ -1,6 +1,6 @@
-# Pesquisa e fundamentos da versão 4.0
+# Pesquisa e fundamentos editoriais
 
-Consulta: 12 de novembro de 2026. As recomendações combinam critérios técnicos,
+Base da versão 4.0 consultada em 12 de novembro de 2026. As recomendações combinam critérios técnicos,
 orientações dos próprios mantenedores e decisões editoriais da Humanizador.
 A pesquisa não valida a skill como detector de conteúdo gerado por IA.
 
@@ -12,6 +12,7 @@ A pesquisa não valida a skill como detector de conteúdo gerado por IA.
 - Unicode e proveniência
 - Material enviado pelo autor
 - Decisões editoriais adotadas
+- Evidências e preparação para publicação (4.2)
 
 ## Como interpretar as fontes
 
@@ -190,3 +191,48 @@ captura são adaptações críticas ao contexto apresentado.
 Não houve estudo de usuários que comprovasse o efeito dessas regras neste pacote.
 Testes automatizados verificam helpers e consistência; casos comportamentais
 verificam exemplos de uso e precisam continuar evoluindo com evidências reais.
+
+## Evidências e preparação para publicação (4.2)
+
+Consulta: 8 de dezembro de 2026. As regras e os exemplos desta revisão foram
+redigidos para o Humanizador; as fontes abaixo orientam a avaliação editorial.
+
+### TEXT1. Wikipédia, Sinais de texto gerado por inteligência artificial
+
+https://pt.wikipedia.org/wiki/Wikip%C3%A9dia:Sinais_de_texto_gerado_por_intelig%C3%AAncia_artificial
+
+Revisão consultada:
+https://pt.wikipedia.org/w/index.php?title=Wikip%C3%A9dia:Sinais_de_texto_gerado_por_intelig%C3%AAncia_artificial&oldid=73274816
+
+Ensaio comunitário, com observações dependentes do contexto e parte dos exemplos
+adaptada do inglês. Motivou casos sobre resíduos de produção, referências inadequadas
+e inferências feitas diante de informação ausente. Não oferece prova de autoria
+nem uma lista universal de proibições. A aplicação na skill avalia o defeito concreto
+e preserva as diferenças entre um verbete, um post, uma proposta e um relato pessoal.
+
+### TEXT2. Wikipédia, Verificabilidade
+
+https://pt.wikipedia.org/wiki/Wikip%C3%A9dia:Verificabilidade
+
+A política enciclopédica exige apoio das fontes para o conteúdo. A adaptação para
+a skill é uma conferência proporcional de correspondência entre fonte e afirmação,
+quando pertinente à tarefa. Não impõe bibliografia a opiniões pessoais nem transforma
+uma revisão de estilo em certificação factual.
+
+### TEXT3. Wikipédia, Nada de pesquisa inédita
+
+https://pt.wikipedia.org/wiki/Wikip%C3%A9dia:Nada_de_pesquisa_in%C3%A9dita
+
+A política distingue conteúdo das fontes de conclusões acrescentadas pelo editor.
+A skill preserva essa atribuição, mas permite análise autoral pedida pelo usuário,
+identificada como análise. A proibição enciclopédica de pesquisa original não se
+estende a todos os gêneros atendidos pelo Humanizador.
+
+### TEXT4. GOV.UK, Use clear language
+
+https://guidance.publishing.service.gov.uk/writing-to-gov-uk-standards/writing-guidelines/clear-language/
+
+Orienta linguagem direta e admite termos especializados quando necessários. A
+adaptação para o português usa verbos e agentes claros sem retirar precisão,
+regionalismos ou voz. Limites de extensão e convenções específicas do inglês não
+são convertidos em regras universais para nossos textos.
